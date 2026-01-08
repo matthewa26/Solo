@@ -1,7 +1,7 @@
 {
     "name": "solo",
     "description": "A Ghost theme",
-    "version": "1.0.0",
+    "version": "1.0.3",
     "private": true,
     "engines": {
         "ghost": ">=5.0.0"
@@ -44,12 +44,12 @@
         "custom": {
             "background_color": {
                 "type": "color",
-                "default": "#ffffff"
+                "default": "#fff8e7"
             },
             "navigation_layout": {
                 "type": "select",
                 "options": ["Logo on the left", "Logo in the middle", "Stacked"],
-                "default": "Logo on the left"
+                "default": "Logo in the middle"
             },
             "typography": {
                 "type": "select",
@@ -67,12 +67,12 @@
             },
             "primary_header": {
                 "type": "text",
-                "default": "Welcome to my site",
+                "default": "Ad Altare Dei",
                 "group": "homepage"
             },
             "secondary_header": {
                 "type": "text",
-                "default": "Subscribe below to receive my latest posts directly in your inbox",
+                "default": "A Seminarian's Thoughts on Prayer, Sacrifice, and Priestly Formation",
                 "group": "homepage"
             },
             "post_feed_layout": {
