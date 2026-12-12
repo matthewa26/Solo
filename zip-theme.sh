@@ -4,7 +4,7 @@
 # Excludes development files and git repository
 # Automatically increments build number in version
 
-THEME_NAME="massively-ghost-theme"
+THEME_NAME="solo-ghost-theme"
 PACKAGE_JSON="package.json"
 
 # Colors for output
